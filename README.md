@@ -7,6 +7,31 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
+## Sra. del Cobre
+
+Sitio web corporativo de Sra. del Cobre (Laravel 12 + MySQL 8.4 + Vite 7).
+
+### Desarrollo local con Docker
+
+```bash
+cp .env.example .env
+docker compose up -d --build
+```
+
+La primera vez el `entrypoint` instala dependencias, genera `APP_KEY` y ejecuta las migraciones.
+
+| Servicio | URL |
+|----------|-----|
+| App (Laravel) | http://localhost:8000 |
+| Vite (HMR) | http://localhost:5173 |
+| phpMyAdmin | http://localhost:8080 |
+| MySQL | `localhost:3306` |
+
+```bash
+docker compose logs -f app   # ver logs
+docker compose down          # detener
+```
+
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
